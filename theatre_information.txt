@@ -1,0 +1,71 @@
+
+SHAN THEATRE - THEATRE INFORMATION
+
+THEATRE NAME: SHAN Theatre
+Location: Madurai, Tamil Nadu, India
+Type: Multiplex Cinema Theatre
+Total Screens: 3
+Total Seating Capacity: 600 Seats
+
+THEATRE SCREEN DETAILS:
+
+SCREEN 1:
+Screen Type: Premium Cinema Screen
+Resolution: 4K
+Audio System: Dolby Atmos
+Seating Capacity: 250
+Available Seats: Regular Seats and Recliner Seats
+Recliner Availability: No
+
+SCREEN 2:
+Screen Type: Luxury Cinema Screen
+Resolution: 4K
+Audio System: Dolby Atmos
+Seating Capacity: 200
+Available Seats: Regular Seats and Recliner Seats
+Recliner Availability: Yes
+
+SCREEN 3:
+Screen Type: Standard Cinema Screen
+Resolution: 2K
+Audio System: Digital Surround Sound
+Seating Capacity: 150
+Available Seats: Regular Seats
+Recliner Availability: No
+
+SEATING INFORMATION:
+
+Regular Seats:
+Comfortable standard cinema seating available in all three screens.
+
+Recliner Seats:
+Premium adjustable seating available only in Screen 2.
+
+FAMILY FACILITIES:
+
+Family Seating: Available
+Children's Seating: Available
+Wheelchair Accessibility: Available
+Family Waiting Area: Available
+
+PARKING FACILITIES:
+
+Car Parking: Available
+Bike Parking: Available
+Parking Security: Available
+Parking Charges: Rs. 30 for bikes and Rs. 50 for cars.
+
+OTHER THEATRE FACILITIES:
+
+Air Conditioning: Available
+Food Counter: Available
+Drinking Water: Available
+Restrooms: Available
+Online Ticket Booking: Available
+Customer Support: Available
+
+THEATRE COMFORT:
+
+All screens are air-conditioned.
+Theatre cleaning is performed regularly.
+Customer assistance is available at the reception counter.

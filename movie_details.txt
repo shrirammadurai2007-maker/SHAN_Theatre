@@ -1,0 +1,61 @@
+
+SHAN THEATRE - MOVIE DETAILS
+
+THEATRE NAME: SHAN Theatre
+
+MOVIE 1:
+Movie Name: The Lost Kingdom
+Genre: Action, Adventure, Fantasy
+Language: English
+Duration: 2 hours 30 minutes
+Director: James Carter
+Cast: Alex Morgan, David Wilson, Emily Rose
+Description: The Lost Kingdom is an adventure movie about a young warrior who discovers an ancient kingdom and fights against powerful enemies to protect its people.
+Suitable For: Teenagers and Adults
+Available Format: 2K, 4K
+Rating: 8.5/10
+
+MOVIE 2:
+Movie Name: Galaxy Warriors
+Genre: Science Fiction, Action
+Language: English
+Duration: 2 hours 15 minutes
+Director: Robert Smith
+Cast: Michael Brown, Sarah Johnson, Daniel Lee
+Description: Galaxy Warriors is a science fiction movie about a team of space explorers who protect the galaxy from an unknown enemy.
+Suitable For: Teenagers and Adults
+Available Format: 4K
+Rating: 8.2/10
+
+MOVIE 3:
+Movie Name: Family Adventures
+Genre: Comedy, Family
+Language: Tamil
+Duration: 2 hours
+Director: Arun Kumar
+Cast: Vijay Raj, Priya Sharma, Karthik
+Description: Family Adventures is a family comedy movie about a family travelling together and experiencing funny and memorable situations.
+Suitable For: All Age Groups
+Available Format: 2K
+Rating: 8.0/10
+
+MOVIE 4:
+Movie Name: Mystery House
+Genre: Thriller, Mystery
+Language: Tamil
+Duration: 2 hours 10 minutes
+Director: Suresh Kumar
+Cast: Arjun, Meera, Sanjay
+Description: Mystery House is a thriller movie about a mysterious house where a group of friends discover unexpected secrets.
+Suitable For: Adults
+Available Format: 2K, 4K
+Rating: 8.3/10
+
+MOVIE GENRE INFORMATION:
+
+Action: Movies featuring fights, battles and exciting sequences.
+Adventure: Movies involving exploration and exciting journeys.
+Comedy: Movies designed to entertain audiences through humour.
+Science Fiction: Movies involving futuristic technology and scientific concepts.
+Thriller: Movies designed to create suspense and excitement.
+Family: Movies suitable for family entertainment.

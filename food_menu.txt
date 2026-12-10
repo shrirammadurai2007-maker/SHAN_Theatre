@@ -1,0 +1,66 @@
+
+SHAN THEATRE - FOOD MENU
+
+THEATRE NAME: SHAN Theatre
+
+POPCORN:
+
+Small Popcorn: Rs. 80
+Medium Popcorn: Rs. 120
+Large Popcorn: Rs. 180
+Caramel Popcorn: Rs. 200
+Cheese Popcorn: Rs. 180
+
+BEVERAGES:
+
+Small Soft Drink: Rs. 60
+Medium Soft Drink: Rs. 90
+Large Soft Drink: Rs. 120
+Fresh Lime Juice: Rs. 80
+Bottled Water: Rs. 30
+
+SNACKS:
+
+French Fries: Rs. 100
+Veg Sandwich: Rs. 120
+Cheese Sandwich: Rs. 150
+Veg Burger: Rs. 140
+Paneer Roll: Rs. 130
+
+COMBO OFFERS:
+
+Combo 1:
+One Medium Popcorn and One Small Soft Drink.
+Price: Rs. 160
+
+Combo 2:
+One Large Popcorn and Two Medium Soft Drinks.
+Price: Rs. 320
+
+Combo 3:
+Two Veg Burgers and Two Small Soft Drinks.
+Price: Rs. 350
+
+Combo 4:
+One Caramel Popcorn and One Fresh Lime Juice.
+Price: Rs. 250
+
+FOOD INFORMATION:
+
+Vegetarian Options: Available
+Non-Vegetarian Options: Not Available
+Food Counter: Available
+Online Food Ordering: Not Available
+Food Delivery to Seats: Not Available
+
+FOOD POLICIES:
+
+Outside food and beverages are not permitted inside the theatre.
+Food items purchased at the theatre food counter are allowed.
+Customers should follow theatre food and cleanliness guidelines.
+
+FOOD RECOMMENDATIONS:
+
+For popcorn lovers, Caramel Popcorn is recommended.
+For families, Combo 2 is a suitable option.
+For customers looking for snacks, French Fries and Veg Sandwich are available.
